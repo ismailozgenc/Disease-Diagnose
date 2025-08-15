@@ -1,0 +1,589 @@
+{
+  "sex": {
+    "canonical_name": "Sex",
+    "display_name": "Sex",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["Male", "Female"],
+    "value_map": {"Male": 1, "Female": 0},
+    "accepted_inputs": {
+      "male": "Male",
+      "m": "Male",
+      "1": "Male",
+      "female": "Female",
+      "f": "Female",
+      "0": "Female",
+      "sex": "Female"
+    },
+    "icon": "👤",
+    "required": true,
+    "tooltip": "Biological sex. M/F accepted."
+  },
+
+  "Diabetes_binary": {
+    "canonical_name": "Diabetes_binary",
+    "display_name": "Diabetes Diagnosis",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No (0)", "Prediabetes (1)", "Diabetes (2)"],
+    "value_map": {"No (0)": 0, "Prediabetes (1)": 1, "Diabetes (2)": 2},
+    "accepted_inputs": {"0": 0, "no": 0, "none": 0, "1": 1, "prediabetes": 1, "2": 2, "diabetes": 2},
+    "icon": "🩺",
+    "required": false,
+    "tooltip": "0=No diabetes, 1=Prediabetes, 2=Diabetes"
+  },
+
+  "HighBP": {
+    "canonical_name": "HighBP",
+    "display_name": "High Blood Pressure",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "💓",
+    "required": false,
+    "tooltip": "Told by a health professional that you have high blood pressure."
+  },
+
+  "HighChol": {
+    "canonical_name": "HighChol",
+    "display_name": "High Cholesterol",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🧾",
+    "required": false,
+    "tooltip": "Told by a health professional that you have high cholesterol."
+  },
+
+  "CholCheck": {
+    "canonical_name": "CholCheck",
+    "display_name": "Cholesterol Check (past 5 years)",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🩸",
+    "required": false,
+    "tooltip": "Have you had a cholesterol check in the past 5 years?"
+  },
+
+  "BMI": {
+    "canonical_name": "BMI",
+    "display_name": "BMI",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 5,
+    "max": 80,
+    "accepted_inputs": {},
+    "icon": "⚖️",
+    "required": false,
+    "tooltip": "Body Mass Index (kg/m²). Enter numeric value (e.g., 24.5)."
+  },
+
+  "Smoker": {
+    "canonical_name": "Smoker",
+    "display_name": "Smoked >100 cigarettes?",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🚬",
+    "required": false,
+    "tooltip": "Have you smoked at least 100 cigarettes in your lifetime?"
+  },
+
+  "Stroke_history": {
+    "canonical_name": "Stroke",
+    "display_name": "History of Stroke",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🧠",
+    "required": false,
+    "tooltip": "Have you ever been told you had a stroke?"
+  },
+
+  "HeartDiseaseorAttack": {
+    "canonical_name": "HeartDiseaseorAttack",
+    "display_name": "Coronary Heart Disease / Heart Attack",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "❤️",
+    "required": false,
+    "tooltip": "Have you ever been told you had coronary heart disease or heart attack?"
+  },
+
+  "PhysActivity": {
+    "canonical_name": "PhysActivity",
+    "display_name": "Physical Activity (past 30 days)",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🏃",
+    "required": false,
+    "tooltip": "Any physical activity beyond your regular job in the past 30 days?"
+  },
+
+  "Fruits": {
+    "canonical_name": "Fruits",
+    "display_name": "Daily Fruit Consumption",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🍎",
+    "required": false,
+    "tooltip": "Do you eat fruit 1 or more times per day?"
+  },
+
+  "Veggies": {
+    "canonical_name": "Veggies",
+    "display_name": "Daily Vegetable Consumption",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🥦",
+    "required": false,
+    "tooltip": "Do you eat vegetables 1 or more times per day?"
+  },
+
+  "HvyAlcoholConsump": {
+    "canonical_name": "HvyAlcoholConsump",
+    "display_name": "Heavy Alcohol Consumption",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🍺",
+    "required": false,
+    "tooltip": "Men >14 drinks/week or women >7 drinks/week."
+  },
+
+  "AnyHealthcare": {
+    "canonical_name": "AnyHealthcare",
+    "display_name": "Any Healthcare Coverage",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🩺",
+    "required": false,
+    "tooltip": "Do you have any kind of health care coverage?"
+  },
+
+  "NoDocbcCost": {
+    "canonical_name": "NoDocbcCost",
+    "display_name": "Skipped Care Due to Cost",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "💸",
+    "required": false,
+    "tooltip": "Skipped seeing a doctor due to cost in the past 12 months?"
+  },
+
+  "GenHlth": {
+    "canonical_name": "GenHlth",
+    "display_name": "Overall Health Rating",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["1 - Excellent", "2 - Very Good", "3 - Good", "4 - Fair", "5 - Poor"],
+    "value_map": {"1 - Excellent": 1, "2 - Very Good": 2, "3 - Good": 3, "4 - Fair": 4, "5 - Poor": 5},
+    "accepted_inputs": {"excellent": 1, "very good": 2, "good": 3, "fair": 4, "poor": 5, "1": 1, "2": 2, "3": 3, "4": 4, "5": 5},
+    "icon": "📋",
+    "required": false,
+    "tooltip": "Scale: 1=Excellent ... 5=Poor"
+  },
+
+  "MentHlth": {
+    "canonical_name": "MentHlth",
+    "display_name": "Mentally Unhealthy Days (30d)",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 0,
+    "max": 30,
+    "accepted_inputs": {},
+    "icon": "🧭",
+    "required": false,
+    "tooltip": "How many days was your mental health not good during the past 30 days? (0-30)"
+  },
+
+  "PhysHlth": {
+    "canonical_name": "PhysHlth",
+    "display_name": "Physically Unhealthy Days (30d)",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 0,
+    "max": 30,
+    "accepted_inputs": {},
+    "icon": "🩹",
+    "required": false,
+    "tooltip": "How many days was your physical health not good during the past 30 days? (0-30)"
+  },
+
+  "DiffWalk": {
+    "canonical_name": "DiffWalk",
+    "display_name": "Difficulty Walking / Stairs",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no": 0, "n": 0, "0": 0, "yes": 1, "y": 1, "1": 1},
+    "icon": "🦽",
+    "required": false,
+    "tooltip": "Do you have serious difficulty walking or climbing stairs?"
+  },
+
+  "Age": {
+    "canonical_name": "Age",
+    "display_name": "Age Category",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": [
+      "1 - 18-24", "2 - 25-29", "3 - 30-34", "4 - 35-39", "5 - 40-44",
+      "6 - 45-49", "7 - 50-54", "8 - 55-59", "9 - 60-64", "10 - 65-69",
+      "11 - 70-74", "12 - 75-79", "13 - 80+"
+    ],
+    "value_map": {
+      "1 - 18-24": 1, "2 - 25-29": 2, "3 - 30-34": 3, "4 - 35-39": 4,
+      "5 - 40-44": 5, "6 - 45-49": 6, "7 - 50-54": 7, "8 - 55-59": 8,
+      "9 - 60-64": 9, "10 - 65-69": 10, "11 - 70-74": 11, "12 - 75-79": 12,
+      "13 - 80+": 13
+    },
+    "accepted_inputs": {"18-24": 1, "25-29": 2, "30-34": 3, "35-39": 4, "40-44": 5, "45-49": 6, "50-54": 7, "55-59": 8, "60-64": 9, "65-69": 10, "70-74": 11, "75-79": 12, "80+": 13},
+    "icon": "🎂",
+    "required": true,
+    "tooltip": "Select age bracket (used in diabetes dataset)."
+  },
+
+  "Education": {
+    "canonical_name": "Education",
+    "display_name": "Education Level",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["1 - No School/Kindergarten","2 - Elementary","3 - Some High School","4 - HS Grad/GED","5 - Some College/Tech","6 - College Grad"],
+    "value_map": {"1 - No School/Kindergarten": 1,"2 - Elementary": 2,"3 - Some High School": 3,"4 - HS Grad/GED": 4,"5 - Some College/Tech": 5,"6 - College Grad": 6},
+    "accepted_inputs": {"1":1,"2":2,"3":3,"4":4,"5":5,"6":6},
+    "icon": "🎓",
+    "required": false,
+    "tooltip": "Education level (dataset-specific codes)."
+  },
+
+  "Income": {
+    "canonical_name": "Income",
+    "display_name": "Household Income",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["1 - <$10k","2 - <$15k","3 - <$20k","4 - <$25k","5 - <$35k","6 - <$50k","7 - <$75k","8 - $75k+"],
+    "value_map": {"1 - <$10k":1,"2 - <$15k":2,"3 - <$20k":3,"4 - <$25k":4,"5 - <$35k":5,"6 - <$50k":6,"7 - <$75k":7,"8 - $75k+":8},
+    "accepted_inputs": {"1":1,"2":2,"3":3,"4":4,"5":5,"6":6,"7":7,"8":8},
+    "icon": "🏠",
+    "required": false,
+    "tooltip": "Household income bracket (dataset-specific codes)."
+  },
+
+  "gender": {
+    "canonical_name": "gender",
+    "display_name": "Gender",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["Male", "Female", "Other"],
+    "value_map": {"Male": "Male", "Female": "Female", "Other": "Other"},
+    "accepted_inputs": {"male": "Male", "m": "Male", "female": "Female", "f": "Female", "other": "Other"},
+    "icon": "👥",
+    "required": true,
+    "tooltip": "Gender as recorded in stroke dataset (string values)."
+  },
+
+  "age": {
+    "canonical_name": "age",
+    "display_name": "Age (years)",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 0,
+    "max": 120,
+    "accepted_inputs": {},
+    "icon": "📅",
+    "required": true,
+    "tooltip": "Enter age in years (integer)."
+  },
+
+  "hypertension": {
+    "canonical_name": "hypertension",
+    "display_name": "Hypertension",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no":0,"n":0,"0":0,"yes":1,"y":1,"1":1},
+    "icon": "💢",
+    "required": false,
+    "tooltip": "1 = hypertension, 0 = no hypertension (dataset field)."
+  },
+
+  "heart_disease": {
+    "canonical_name": "heart_disease",
+    "display_name": "Heart Disease (history)",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no":0,"n":0,"0":0,"yes":1,"y":1,"1":1},
+    "icon": "❤️",
+    "required": false,
+    "tooltip": "1 = has history of heart disease, 0 otherwise (stroke dataset)."
+  },
+
+  "ever_married": {
+    "canonical_name": "ever_married",
+    "display_name": "Ever Married",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["Yes", "No"],
+    "value_map": {"Yes": "Yes", "No": "No"},
+    "accepted_inputs": {"yes":"Yes","no":"No","y":"Yes","n":"No"},
+    "icon": "💍",
+    "required": false,
+    "tooltip": "Marital status (Yes/No)."
+  },
+
+  "work_type": {
+    "canonical_name": "work_type",
+    "display_name": "Work Type",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["Private", "Self-employed", "children", "Govt_job", "Never_worked"],
+    "value_map": {"Private":"Private","Self-employed":"Self-employed","children":"children","Govt_job":"Govt_job","Never_worked":"Never_worked"},
+    "accepted_inputs": {"private":"Private","self-employed":"Self-employed","self employed":"Self-employed","children":"children","govt_job":"Govt_job","government employee":"Govt_job","never worked":"Never_worked"},
+    "icon": "🏢",
+    "required": false,
+    "tooltip": "Work type categories used in stroke dataset."
+  },
+
+  "Residence_type": {
+    "canonical_name": "Residence_type",
+    "display_name": "Residence Type",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["Urban", "Rural"],
+    "value_map": {"Urban":"Urban","Rural":"Rural"},
+    "accepted_inputs": {"urban":"Urban","rural":"Rural"},
+    "icon": "🏙️",
+    "required": false,
+    "tooltip": "Urban or Rural residence."
+  },
+
+  "avg_glucose_level": {
+    "canonical_name": "avg_glucose_level",
+    "display_name": "Average Glucose Level (mg/dL)",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 30,
+    "max": 800,
+    "accepted_inputs": {},
+    "icon": "🩸",
+    "required": false,
+    "tooltip": "Average glucose level (float)."
+  },
+
+  "bmi": {
+    "canonical_name": "bmi",
+    "display_name": "BMI",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 5,
+    "max": 80,
+    "accepted_inputs": {},
+    "icon": "⚖️",
+    "required": false,
+    "tooltip": "Body mass index (float)."
+  },
+
+  "smoking_status": {
+    "canonical_name": "smoking_status",
+    "display_name": "Smoking Status",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["formerly smoked", "never smoked", "smokes", "unknown"],
+    "value_map": {"formerly smoked":"formerly smoked","never smoked":"never smoked","smokes":"smokes","unknown":"unknown"},
+    "accepted_inputs": {"formerly smoked":"formerly smoked","former":"formerly smoked","never smoked":"never smoked","never":"never smoked","smokes":"smokes","smoker":"smokes","unknown":"unknown","unk":"unknown"},
+    "icon": "🚬",
+    "required": false,
+    "tooltip": "Formerly smoked / never smoked / smokes / unknown"
+  },
+
+  "cp": {
+    "canonical_name": "cp",
+    "display_name": "Chest Pain Type",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["0 - typical angina", "1 - atypical angina", "2 - non-anginal pain", "3 - asymptomatic"],
+    "value_map": {"0 - typical angina": 0, "1 - atypical angina": 1, "2 - non-anginal pain": 2, "3 - asymptomatic": 3},
+    "accepted_inputs": {"0":"0","1":"1","2":"2","3":"3","typical":"0 - typical angina","atypical":"1 - atypical angina","non-anginal":"2 - non-anginal pain","asymptomatic":"3 - asymptomatic"},
+    "icon": "🫀",
+    "required": true,
+    "tooltip": "0=typical angina, 1=atypical, 2=non-anginal, 3=asymptomatic"
+  },
+
+  "trestbps": {
+    "canonical_name": "trestbps",
+    "display_name": "Resting Blood Pressure (mm Hg)",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 50,
+    "max": 300,
+    "accepted_inputs": {},
+    "icon": "🩺",
+    "required": true,
+    "tooltip": "Resting blood pressure (in mm Hg)."
+  },
+
+  "chol": {
+    "canonical_name": "chol",
+    "display_name": "Cholesterol (mg/dl)",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 50,
+    "max": 1000,
+    "accepted_inputs": {},
+    "icon": "🧾",
+    "required": true,
+    "tooltip": "Total cholesterol in mg/dl."
+  },
+
+  "fbs": {
+    "canonical_name": "fbs",
+    "display_name": "Fasting Blood Sugar > 120 mg/dl?",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no":0,"n":0,"0":0,"yes":1,"y":1,"1":1},
+    "icon": "🍽️",
+    "required": false,
+    "tooltip": "Yes if fasting blood sugar > 120 mg/dl, else No"
+  },
+
+  "restecg": {
+    "canonical_name": "restecg",
+    "display_name": "Resting ECG",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["0", "1", "2"],
+    "value_map": {"0": 0, "1": 1, "2": 2},
+    "accepted_inputs": {"0":"0","1":"1","2":"2"},
+    "icon": "📈",
+    "required": false,
+    "tooltip": "Resting ECG results (0,1,2)."
+  },
+
+  "thalach": {
+    "canonical_name": "thalach",
+    "display_name": "Max Heart Rate Achieved",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 20,
+    "max": 260,
+    "accepted_inputs": {},
+    "icon": "🏃‍♂️",
+    "required": false,
+    "tooltip": "Maximum heart rate achieved."
+  },
+
+  "exang": {
+    "canonical_name": "exang",
+    "display_name": "Exercise Induced Angina",
+    "type": "binary",
+    "ui_widget": "radio",
+    "choices": ["No", "Yes"],
+    "value_map": {"No": 0, "Yes": 1},
+    "accepted_inputs": {"no":0,"n":0,"0":0,"yes":1,"y":1,"1":1},
+    "icon": "🏋️",
+    "required": false,
+    "tooltip": "Yes if induced angina, No otherwise"
+  },
+
+  "oldpeak": {
+    "canonical_name": "oldpeak",
+    "display_name": "ST Depression (oldpeak)",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 0,
+    "max": 10,
+    "accepted_inputs": {},
+    "icon": "📉",
+    "required": false,
+    "tooltip": "ST depression induced by exercise relative to rest"
+  },
+
+  "slope": {
+    "canonical_name": "slope",
+    "display_name": "ST Slope",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": ["0","1","2"],
+    "value_map": {"0": 0, "1": 1, "2": 2},
+    "accepted_inputs": {"0":"0","1":"1","2":"2"},
+    "icon": "📊",
+    "required": false,
+    "tooltip": "Slope of peak exercise ST segment (0/1/2)"
+  },
+
+  "ca": {
+    "canonical_name": "ca",
+    "display_name": "Number of Colored Vessels",
+    "type": "numeric",
+    "ui_widget": "number",
+    "min": 0,
+    "max": 4,
+    "accepted_inputs": {"0":0,"1":1,"2":2,"3":3,"4":4},
+    "icon": "🧷",
+    "required": false,
+    "tooltip": "Number of major vessels (0-3) colored by fluoroscopy"
+  },
+
+  "thal": {
+    "canonical_name": "thal",
+    "display_name": "Thalassemia (thal)",
+    "type": "categorical",
+    "ui_widget": "select",
+    "choices": [
+      "0 - normal",
+      "1 - fixed defect",
+      "2 - reversible defect"
+    ],
+    "value_map": {
+      "0 - normal": 0,
+      "1 - fixed defect": 1,
+      "2 - reversible defect": 2
+    },
+    "accepted_inputs": {
+      "0": 0, "normal": 0, "3": 0,
+      "1": 1, "fixed": 1,
+      "2": 2, "reversible": 2, "reversable": 2, "reversible defect": 2
+    },
+    "icon": "🧪",
+    "required": false,
+    "tooltip": "0 = normal, 1 = fixed defect, 2 = reversible defect"
+  }
+}

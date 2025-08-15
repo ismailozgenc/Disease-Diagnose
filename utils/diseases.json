@@ -1,0 +1,40 @@
+{
+  "Heart Disease": {
+    "features": [
+      "age","sex","cp","trestbps","chol","fbs","restecg","thalach","exang","oldpeak","slope","ca","thal"
+    ],
+    "overrides": {
+      "sex": {"display_name": "Gender", "ui_widget": "select"},
+      "age": {"display_name": "Age (years)", "ui_widget": "number"}
+    },
+    "model_input_order": [
+      "age","sex","cp","trestbps","chol","fbs","restecg","thalach","exang","oldpeak","slope","ca","thal"
+    ]
+  },
+
+  "Stroke": {
+    "features": [
+      "gender","age","hypertension","heart_disease","ever_married","work_type","Residence_type","avg_glucose_level","bmi","smoking_status"
+    ],
+    "overrides": {
+      "gender": {"display_name": "Gender", "canonical_name": "gender"},
+      "Residence_type": {"display_name": "Residence Type"}
+    },
+    "model_input_order": [
+      "gender","age","hypertension","heart_disease","ever_married","work_type","Residence_type","avg_glucose_level","bmi","smoking_status"
+    ]
+  },
+
+  "Diabetes": {
+    "features": [
+      "HighBP","HighChol","CholCheck","BMI","Smoker","Stroke_history","HeartDiseaseorAttack","PhysActivity","Fruits","Veggies","HvyAlcoholConsump","AnyHealthcare","NoDocbcCost","GenHlth","MentHlth","PhysHlth","DiffWalk","sex","Age","Education","Income"
+    ],
+    "overrides": {
+      "sex": {"display_name": "Sex", "ui_widget": "select"},
+      "Age": {"display_name": "Age Category", "ui_widget": "select"}
+    },
+    "model_input_order": [
+      "HighBP","HighChol","CholCheck","BMI","Smoker","Stroke","HeartDiseaseorAttack","PhysActivity","Fruits","Veggies","HvyAlcoholConsump","AnyHealthcare","NoDocbcCost","GenHlth","MentHlth","PhysHlth","DiffWalk","sex","Age","Education","Income"
+    ]
+  }
+}
